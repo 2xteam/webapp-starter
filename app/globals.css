@@ -1,0 +1,6 @@
+/* 전체 스타일. Tailwind CSS를 불러옵니다. 화면 꾸미기는 각 페이지의 className에서 합니다. */
+@import "tailwindcss";
+
+body {
+  @apply bg-gray-50 text-gray-900;
+}
