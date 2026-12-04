@@ -48,6 +48,15 @@ models/
 .env.example          필요한 환경변수 목록과 설명
 ```
 
+## 📚 자세한 설정법 · AI에게 맡기기
+
+단계별 설정법(가입, Atlas·R2 연결, 환경변수, admin, 아이디어 옮기기)은 지식 볼트에 정리돼 있어요:
+<https://github.com/2xteam/knowledge-vault> → `00_초입/아이디어를 웹앱으로.md`
+
+AI(클로드 등)에게 이렇게 맡기면 됩니다:
+
+> https://github.com/2xteam/knowledge-vault 를 받아서 `AGENTS.md`를 먼저 읽고, `00_초입/아이디어를 웹앱으로.md`의 순서대로 내 웹앱 셋팅을 도와줘. 내가 직접 눌러야 하는 단계는 멈추고 알려줘.
+
 ---
 
 ## 가입·셋팅 순서
