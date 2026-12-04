@@ -82,7 +82,8 @@ AI(클로드 등)에게 이렇게 맡기면 됩니다:
 
 1. Vercel 프로젝트 화면 위쪽 메뉴 **Storage** (또는 대시보드의 **Marketplace**) 클릭
 2. **MongoDB Atlas** 선택 → **Install / Create**
-3. 플랜은 무료(**Free / M0**), 지역(Region)은 가까운 곳 선택 → 계속 진행해서 클러스터 만들기
+3. 플랜은 무료(**Free / M0**), 지역(Region)은 **서울(ap-northeast-2)** 선택 → 계속 진행해서 클러스터 만들기
+   (이 템플릿의 `vercel.json`이 서버 함수를 서울(`icn1`)에서 돌게 해 둬서, DB도 서울에 두면 빨라요)
 4. 만든 데이터베이스를 **내 프로젝트에 Connect** (환경: Production, Preview, Development 모두 체크)
 5. 프로젝트 **Settings → Environment Variables** 에 `MONGODB_URI` 가 자동으로 생긴 걸 확인
 6. **Deployments → 맨 위 배포의 ⋯ → Redeploy** (환경변수는 재배포해야 반영돼요)
@@ -226,3 +227,5 @@ npm run dev                   # 개발 서버 실행
 - **DB 연결 실패 (timed out)** → Atlas **Network Access** 에 `0.0.0.0/0` 추가
 - **R2 접근 실패 (403 / Access Denied)** → API 토큰 권한이 Object Read & Write 인지, 그 버킷에 적용됐는지 확인
 - **이미지 업로드 실패** → 4MB 이하 이미지인지 확인 (Vercel 요청 크기 한도 때문)
+- **갑자기 DB 연결 시간 초과** → 무료(M0) 클러스터는 오래 안 쓰면 자동 일시정지돼요. Atlas 대시보드에서 **Resume**
+- **빌드는 성공인데 `/`가 404** → Vercel 프로젝트의 Framework Preset이 Next.js인지 확인 (이 템플릿은 `vercel.json`에 고정해 둠)
